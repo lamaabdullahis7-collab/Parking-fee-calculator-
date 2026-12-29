@@ -396,7 +396,7 @@ else:
     if not st.session_state.get("admin_authenticated", False):
         pwd = st.text_input("Enter Admin Password", type="password")
         if st.button("Login", type="primary"):
-            if pwd == MIS211446 :
+            if pwd == "MIS211446" :
                 st.session_state["admin_authenticated"] = True
                 st.rerun()
             else:
